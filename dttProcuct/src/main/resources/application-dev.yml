@@ -1,0 +1,34 @@
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/dattes_db
+    username: dattes_user
+    password: secret123
+  jpa:
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+        show_sql: false
+  flyway:
+    enabled: false
+    locations: classpath:db/migration
+
+  security:
+
+
+server:
+  port: 8080
+
+ftp:
+  host: localhost
+  port: 21
+  username: ftpuser
+  password: ftppass
+  remote:
+    base-dir: /uploads
+  passive-mode: true
+jwt:
+  secret: "UneCleTresLongueSuperSecrete1234567890abcdef"
+  expiration: 7200000

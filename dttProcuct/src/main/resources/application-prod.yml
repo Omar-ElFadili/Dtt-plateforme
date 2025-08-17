@@ -1,0 +1,8 @@
+ftp:
+  host: ${FTP_HOST}
+  port: ${FTP_PORT}
+  username: ${FTP_USERNAME}
+  password: ${FTP_PASSWORD}
+  remote:
+    base-dir: ${FTP_REMOTE_BASEDIR:/uploads}
+  passive-mode: ${FTP_PASSIVE_MODE:true}
